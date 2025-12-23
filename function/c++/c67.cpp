@@ -1,0 +1,10 @@
+//Average of 4 floats
+#include <bits/stdc++.h>
+using namespace std;
+
+int main() {
+    float a,b,c,d;
+    cin >> a >> b >> c >> d;
+    cout << (a+b+c+d)/4;
+    return 0;
+}
